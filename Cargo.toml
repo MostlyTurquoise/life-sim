@@ -1,0 +1,9 @@
+[package]
+name = "life-sim"
+version = "0.1.0"
+edition = "2021"
+
+[dependencies]
+bitvec = "1.0.1"
+pixels = "0.15.0"
+winit = "0.30.12"
